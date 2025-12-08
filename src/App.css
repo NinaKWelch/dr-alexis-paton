@@ -1,0 +1,185 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw;
+  height: 100vh;
+}
+
+header {
+  background-color: #e0e0e0;
+  width: 100%;
+  height: 72px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+
+  h1 {
+    font-size: 18px;
+  }
+
+
+}
+
+main {
+  width: 100%;
+}
+
+nav {
+  margin-left: auto;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+
+  li {
+    font-size: 14px;
+    margin-left: 24px;
+    cursor: pointer;
+  }
+}
+
+footer {
+  width: 100%;
+  margin-top: auto;
+  background-color: #333;
+  color: white;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: flex-end;
+  background-color: #e0e0e0;
+  padding: 0 24px 24px;
+
+  h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  p {
+    font-size: 18px;
+    max-width: 600px;
+  }
+}
+
+.content {
+  display: flex;
+  padding: 24px;
+  margin: 32px auto;
+  max-width: 1200px;
+  gap: 32px;
+  align-items: center;
+
+  h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  blockquote {
+    font-style: italic;
+    margin: 16px 0;
+    padding-left: 16px;
+    border-left: 4px solid #ccc;
+  }
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  background-color: #007BFF;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: #0056b3;
+  }
+}
+
+.podcast {
+  margin: 24px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.research-projects {
+  width: 100%;
+} 
+
+.submenu {
+  position: relative;
+}
+
+.submenu-items {
+  position: absolute;
+  flex-direction: column;
+  top: 100%;
+  left: 0;
+  /* background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); */
+  z-index: 1000;
+
+  li {
+    padding: 8px 16px;
+    white-space: nowrap;
+
+    &:hover {
+      background-color: #f0f0f0;
+    }
+  }
+}
+
+
+.wrapper {
+  background-color: #e0e0e0;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  p {
+    margin-bottom: 24px;;
+  }
+}
+
+.right {
+  /* align-self: flex-end; */
+  margin-left: auto;
+}
+
+.post {
+ flex-direction: column;
+}
+
+.post-item {
+  display: flex;
+  gap: 24px;
+}
+
+.inline {
+  display: inline-block;
+  margin-right: 16px;
+}
+
